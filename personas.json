@@ -214,5 +214,41 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "chanda",
+    "platform": "android",
+    "profile": "Student in Lusaka, 22, budget of K600 a night, cheap Android phone, mobile data that drops.",
+    "goal": "Find an affordable place to stay in Lusaka for a weekend.",
+    "locale": "en-GB",
+    "geo": [-15.3875, 28.3228],
+    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.15, "theme": "light", "network": "flaky"}
+  },
+  {
+    "id": "mwape",
+    "platform": "android",
+    "profile": "Civil servant, 58, travels for work, uses Android's largest font size, careful with every button.",
+    "goal": "Find a lodge in Livingstone for a work trip and understand the price before booking.",
+    "locale": "en-GB",
+    "geo": [-17.8419, 25.8543],
+    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light"}
+  },
+  {
+    "id": "natasha",
+    "platform": "ios",
+    "profile": "Marketing officer in Lusaka, 31, plans weekend trips with friends, quick and impatient, dark mode.",
+    "goal": "Find a lodge in Livingstone for a weekend with friends and see how group trips work.",
+    "locale": "en-GB",
+    "geo": [-15.3875, 28.3228],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "dark"}
+  },
+  {
+    "id": "james",
+    "platform": "ios",
+    "profile": "Visitor from the UK, 45, first time in Zambia, plans on an iPad, has never heard of Skidmo.",
+    "goal": "Work out what Skidmo is and shortlist two places to stay in Lusaka.",
+    "locale": "en-GB",
+    "geo": [-15.3875, 28.3228],
+    "device": {"simulator": "iPad Air 11-inch (M2)", "ios": 18, "text_size": "large", "theme": "light"}
   }
 ]
